@@ -1,0 +1,56 @@
+RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
+Data: 20/05/2026
+Empresa: Abstergo Industries
+Responsável: Colin Stephenson
+
+Introdução
+Este relatório apresenta o processo de implementação de ferramentas na empresa Abstergo Industries, realizado por Colin Stephenson. O objetivo do projeto foi elencar 3 serviços AWS, com a finalidade de realizar diminuição de custos imediatos e otimizar a infraestrutura tecnológica da organização.
+
+Descrição do Projeto
+O projeto de implementação de ferramentas foi dividido em 3 etapas, cada uma com seus objetivos específicos:
+
+Etapa 1
+Amazon EC2 Reserved Instances
+
+Foco: Redução de custos em servidores de aplicação.
+
+Caso de uso: Migração de workloads críticos para instâncias reservadas, garantindo economia de até 40% em relação às instâncias sob demanda.
+
+Etapa 2
+Amazon S3 Intelligent-Tiering
+
+Foco: Otimização de armazenamento de dados.
+
+Caso de uso: Implementação de política de armazenamento inteligente para arquivos pouco acessados, reduzindo custos sem comprometer a disponibilidade.
+
+Etapa 3
+AWS Lambda
+
+Foco: Eliminação de custos com servidores dedicados.
+
+Caso de uso: Substituição de processos batch por funções serverless, permitindo execução sob demanda e cobrando apenas pelo tempo de processamento utilizado.
+
+Conclusão
+A implementação de ferramentas na empresa Abstergo Industries tem como esperado:
+
+Redução imediata de custos operacionais
+
+Maior escalabilidade e flexibilidade da infraestrutura
+
+Aumento da eficiência e produtividade dos times de TI
+
+Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
+
+Anexos
+Manual de configuração EC2 Reserved Instances
+
+Política de armazenamento S3 Intelligent-Tiering
+
+Scripts e funções AWS Lambda
+
+Planilhas comparativas de custos antes e depois da implementação
+
+Moderna implementacao de IA para optimizar e fazer uma revolucao em todos os praticos antigos. 
+
+Assinatura do Responsável pelo Projeto:  
+Colin Stephenson
